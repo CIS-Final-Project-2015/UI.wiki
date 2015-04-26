@@ -8,12 +8,12 @@ Accomplishments:
 *Created panels that disappear when necessary
     
 To do list:
-*1make the panels show up as the pause screen
-*2place information on the panels
-*3add textures
-*4create character creation
-*5create load game feature
-*6create shadow effect
+*make the panels show up as the pause screen
+*place information on the panels
+*add textures
+*create character creation
+*create load game feature
+*create shadow effect
 
 What we need:
     Information from the inventory team 
